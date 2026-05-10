@@ -1,0 +1,418 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+    margin: 0px;
+}
+
+.navbar{
+    background-color: #0F1111;
+    height: 65px;
+    display: flex;
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-logo{
+    height: 50px;
+    width: 145px;
+    margin-top: 5px;
+}
+
+.logo{
+    background-image: url(plzzzz.webp);
+    background-size: cover;
+    height: 50px;
+    width: 100%;
+    margin-top: 3px;
+}
+
+.border{
+    border-style: solid;
+    border-color: transparent;
+    border-width: 2px;
+}
+
+.border:hover{
+    border-style: solid;
+    border-color: white;
+    border-width: 2px;
+}
+
+/* box2 */
+
+.nav-address{
+    margin-top: 15px;
+    margin-left: 5px;
+    margin-bottom: 5px;
+}
+
+.delivery{
+    color: #CCCCCC;
+    font-size: 11px;
+    display: flex;
+    margin-left: 18px;
+}
+
+.location{
+    color: white;
+    font-size: 14px;
+}
+
+.add-icon{
+  display: flex;
+}
+
+.category{
+    height: 40px;
+    width: 52px;
+    background-color: #E6E6E6;
+    color: #0f1111;
+    border-left: 10px;
+    border-style: none;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.searchbar{
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.searchbox{
+    height: 40px;
+    width: 715px;
+    margin-left: 0px;
+    border-style: none;
+}
+
+.searchbutton{
+    background-color: orange;
+    height: 40px;
+    width: 40px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.searchbutton:hover{
+    background-color: rgb(223, 169, 67);
+    height: 40px;
+    width: 40px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.language-outer{
+    display: flex;
+    /* position: absolute; */
+    height: 40px;
+    width: 120px;
+    /* left: 1050px;
+    bottom: 677px; */
+    margin-left: 10px;
+}
+
+.language-inner{
+    height: 40px;
+    width: 80px;
+    background-image: url(Flag-United-States-of-America.webp);
+    background-size: cover;
+}
+
+.english{
+    background-color: transparent;
+    border-color: transparent;
+    border-style: none;
+    color: rgb(193, 193, 193);
+}
+
+.nav-signin{
+    /* left: 1175px;
+    position: absolute;
+    bottom: 679px; */
+    text-align: center;
+}
+
+
+.hello{
+    color: white;
+    font-size: 11px;
+}
+
+.Accounts{
+    background-color: transparent;
+    border-color: transparent;
+    border-style: none;
+    color: white;
+    font-size: 16px;
+    margin-left: 7px;
+}
+
+.return{
+    /* left: 1325px;
+    bottom: 679px;
+    position: absolute; */
+    color: white;
+    font-size: 11px;
+    text-align: center;
+    margin-left: 10px;
+}
+
+.Orders{
+    font-size: 16px;
+}
+
+.nav-cart{
+    /* left: 1405px;
+    position: absolute;
+    bottom: 677px; */
+    color: white;
+    display: flex;
+    margin-left: 10px;
+}
+
+.nav-cart i{
+    font-size: 30px;
+    margin-top: 5px;
+}
+
+.cart{
+    font-size: 20px;
+    color:rgb(223, 169, 67);
+    margin-top: 15px;
+}
+
+.nav2 {
+   background-color: #1c2c2c;
+   display: flex;
+   align-items: center;
+   color: white;
+   height: 50px;
+   text-decoration: none;
+
+}
+
+.All{
+    display: flex;
+    margin-left: 20px;
+    align-items: center;
+    justify-content: center;
+    height: 35px;
+    width: 50px;
+    color: white;
+}
+
+.todays-deal{
+    display: flex;
+    margin-left: 20px;
+    align-items: center;
+    justify-content: center;
+    height: 35px;
+    width: 100px;
+    color: white;
+}
+
+.Gift-cards{
+    display: flex;
+    margin-left: 20px;
+    align-items: center;
+    justify-content: center;
+    height: 35px;
+    width: 75px;
+    color: white;
+}
+
+.sell{
+    display: flex;
+    margin-left: 20px;
+    align-items: center;
+    justify-content: center;
+    height: 35px;
+    width: 50px;
+    color: white;
+}
+
+.registry{
+    display: flex;
+    margin-left: 20px;
+    align-items: center;
+    justify-content: center;
+    height: 35px;
+    width: 75px;
+    color: white;
+}
+
+.prime-video{
+    display: flex;
+    margin-left: 30px;
+    align-items: center;
+    justify-content: center;
+    height: 35px;
+    width: 95px;
+    color: white;
+}
+
+.customer-service{
+    display: flex;
+    margin-left: 30px;
+    align-items: center;
+    justify-content: center;
+    height: 35px;
+    width: 130px;
+    color: white;
+}
+
+.color-change{
+    color: white;
+    text-decoration: none;
+}
+
+.hero-section{
+    background-image: url(background\ image.jpg);
+    height: 350px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.Amazonin{
+    display: flex;
+    width: 1030px;
+    height: 40px;
+    background-color: wheat;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.link{
+    color: teal;
+    text-decoration: none;
+}
+
+.shoppingsection{
+    display: flex;
+    height: 390px;
+    background-color: #e5e6e7;
+    justify-content: space-evenly;
+}
+
+.box{
+    height: 370px;
+    width: 23%;
+    background-color: white;
+}
+
+.box1 h3{
+    margin-left: 10px;
+    margin-top: 15px;
+}
+
+.image{
+    background-image: url(ps5.jpg);
+    background-size: contain;
+    height: 242px;
+    width: 300px;
+    margin-top: 10px;
+    margin-left: 24px;
+
+}
+
+.box1{
+    justify-content: center;
+    align-items: center;
+}
+
+.gaming{
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+.box2 h3{
+    margin-left: 10px;
+    margin-top: 15px;
+}
+
+.image2{
+    background-image: url(Mouse.jpg);
+    background-size: cover;
+    height: 242px;
+    width: 300px;
+    margin-top: 10px;
+    margin-left: 24px;
+}
+
+.ComputerAccessories{
+     color: teal;
+     text-decoration: none;
+}
+
+.positionset{
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+.box3 h3{
+    margin-left: 10px;
+    margin-top: 15px;
+}
+
+.image3{
+    background-image: url(jewelry.jpg);
+    background-size: contain;
+    height: 220px;
+    width: 300px;
+    margin-top: 10px;
+    margin-left: 24px;
+}
+
+.box4 h3{
+    margin-left: 10px;
+    margin-top: 15px;
+}
+
+.image4{
+    background-image: url(headphones.jpg);
+    background-size: cover;
+    height: 220px;
+    width: 300px;
+    margin-top: 10px;
+    margin-left: 24px;
+}
+
+footer{
+    background-color: #1c2c2c;
+    height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+    justify-content: center;
+}
+
+.footersection{
+    height: 250px;
+    color: white;
+    text-decoration: none;
+    width: 23%;
+    margin-top: 20px;
+}
+
+.linksection{
+    color: white;
+    text-decoration: none;
+}
+
+.position{
+    margin-top: 20px;
+}
+
+.linksection:hover{
+    color: rgb(66, 66, 129);
+    text-decoration: none;
+}
